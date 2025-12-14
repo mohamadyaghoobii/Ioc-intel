@@ -1,0 +1,7 @@
+ioc,normalized_ioc,ioc_type,threat_score,severity,confidence,category,tags,first_seen,last_seen,is_active,sources,updated_at
+https://evil-update.com/landing,https://evil-update.com/landing,url,95,,high,watering-hole,exploit;redirect,2025-12-14T15:45:01.875378Z,2025-12-14T15:45:01.875378Z,True,manual,2025-12-14T15:45:01.875378Z
+evil-update[.]com,evil-update.com,domain,92,,high,watering-hole,exploit;drive-by,2025-12-14T15:45:01.875378Z,2025-12-14T15:45:01.875378Z,True,manual,2025-12-14T15:45:01.875378Z
+http://badcdn.example/payload.js,http://badcdn.example/payload.js,url,80,,high,malware,dropper;js,2025-12-14T15:45:01.875378Z,2025-12-14T15:45:01.875378Z,True,manual,2025-12-14T15:45:01.875378Z
+badcdn.example,badcdn.example,domain,70,,medium,c2,c2;beaconing,2025-12-14T15:45:01.875378Z,2025-12-14T15:45:01.875378Z,True,manual,2025-12-14T15:45:01.875378Z
+185.199.108.153,185.199.108.153,ip,65,,medium,c2,cdn;hosting,2025-12-14T15:45:01.875378Z,2025-12-14T15:45:01.875378Z,True,manual,2025-12-14T15:45:01.875378Z
+8.8.8.8,8.8.8.8,ip,10,,low,unknown,test,2025-12-14T15:45:01.875378Z,2025-12-14T15:45:01.875378Z,True,manual,2025-12-14T15:45:01.875378Z

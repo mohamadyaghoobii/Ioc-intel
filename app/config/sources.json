@@ -1,0 +1,6 @@
+{
+  "threatfox": { "enabled": true, "limit": 5000, "weight": 40 },
+  "urlhaus":   { "enabled": true, "limit": 5000, "weight": 45 },
+  "otx":       { "enabled": false, "limit": 3000, "weight": 25 },
+  "abuseipdb": { "enabled": false, "limit": 3000, "weight": 30 }
+}
